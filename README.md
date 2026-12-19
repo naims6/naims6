@@ -1,10 +1,17 @@
 ## 💫 About Me:
-I am a Full Stack Developer passionate about building scalable web applications, clean backend systems, and modern user experiences. Focused on continuous learning, problem solving, and growing into a strong Tech Leader who builds impactful products and helps teams grow together.
+I'm an AI Engineer focused on building intelligent AI applications, autonomous agents, and stateful multi-step workflows.
+
+I work with technologies like LangChain, LangGraph, LangSmith and MCP to develop LLM-powered applications, RAG systems, and AI-driven automation.
+
+With a strong foundation in software engineering, backend development, and API design, I enjoy turning complex AI concepts into practical, reliable applications.
+
+My focus is on building AI systems that solve real-world problems.
+
 
 Email: naim.sorker06@gmail.com  Website: https://naims-dev.vercel.app Whatsapp: +88 01908390036
 
 
-## 💻 Tech Stack:
+<!-- ## 💻 Tech Stack:
 
 | Category | Technologies |
 |----------|-------------|
@@ -14,7 +21,18 @@ Email: naim.sorker06@gmail.com  Website: https://naims-dev.vercel.app Whatsapp: 
 | **Payment Integration** | ![SSLCommerz](https://img.shields.io/badge/-SSLCommerz-0054A6?style=flat&logoColor=white) ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?style=flat&logo=stripe&logoColor=white) |
 | **Databases** | ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white) |
 | **DevOps & Deployment** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![CI/CD](https://img.shields.io/badge/-CI/CD-0A66C2?style=flat&logo=githubactions&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat&logo=n8n&logoColor=white) |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat&logo=n8n&logoColor=white) | -->
+
+
+
+## 💻 Tech Stack
+
+| Category | Technologies |
+|----------|-------------|
+| **AI & Agentic Systems** | ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white) ![LangSmith](https://img.shields.io/badge/-LangSmith-1C3C3C?style=flat&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/-RAG-6366F1?style=flat&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-555555?style=flat&logoColor=white) ![AI_Agents](https://img.shields.io/badge/-AI_Agents-8B5CF6?style=flat&logoColor=white) ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat&logo=ollama&logoColor=white) |
+| **Languages & Backend** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) |
+| **Databases & Vector Stores** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Chroma](https://img.shields.io/badge/-Chroma-FF6F61?style=flat&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white) |
+| **Frontend & Infrastructure** | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/-CI/CD-2088FF?style=flat&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) |
 
 
 ## 📊 GitHub Stats:
