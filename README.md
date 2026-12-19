@@ -1,9 +1,7 @@
 ## 💫 About Me:
 I'm an AI Engineer focused on building intelligent AI applications, autonomous agents, and stateful multi-step workflows.
 
-I work with technologies like LangChain, LangGraph, LangSmith and MCP to develop LLM-powered applications, RAG systems, and AI-driven automation.
-
-With a strong foundation in software engineering, backend development, and API design, I enjoy turning complex AI concepts into practical, reliable applications.
+I work with technologies like LangChain, LangGraph, LangSmith and MCP to develop LLM-powered applications, RAG systems, and AI-driven automation.With a strong foundation in software engineering, backend development, and API design, I enjoy turning complex AI concepts into practical, reliable applications.
 
 My focus is on building AI systems that solve real-world problems.
 
